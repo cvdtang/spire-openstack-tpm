@@ -451,7 +451,7 @@ IPA calls the issuer over HTTPS, from whichever network the server is on during 
 
 ## Issuer role and policy
 
-The issuer has its own Keystone user with one custom role, `openstack_tpm_issuer`. [`deploy/README.md`](deploy/README.md#keystone-nova-placement-and-ironic) has the full setup.
+The issuer has its own Keystone user with one custom role, `openstack_tpm_issuer`.
 
 A plain reader role isn't enough for Nova. By default only admins can see which compute host an instance runs on. Nova also rejects system-scoped tokens, and it limits every non-admin lookup to the token's project. The issuer works around this in two steps:
 
